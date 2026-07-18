@@ -1,0 +1,174 @@
+# ResearchOS
+
+An AI-powered multi-agent research platform that autonomously performs literature review, experiment design, data analysis, and presentation generation using persistent memory powered by CockroachDB.
+
+## Features
+
+- Multi-agent research workflow
+- Persistent memory using CockroachDB
+- Semantic search with vector embeddings
+- Literature review
+- Experiment design
+- Dataset analysis
+- PowerPoint generation
+- AWS Bedrock integration
+- Project workspace
+
+## Tech Stack
+
+Frontend
+
+- Next.js
+- TypeScript
+- TailwindCSS
+
+Backend
+
+- FastAPI
+- LangGraph
+- LangChain
+- SQLAlchemy
+
+Database
+
+- CockroachDB
+
+Cloud
+
+- Amazon Bedrock
+- Amazon S3
+
+## Project Structure
+
+research-os/
+├── frontend/
+├── backend/
+└── README.md
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/research-os.git
+
+cd research-os
+```
+
+## Backend Setup
+
+Navigate to the backend directory.
+
+```bash
+cd backend
+```
+
+Create a virtual environment.
+
+### macOS / Linux
+
+```bash
+python3 -m venv .venv
+```
+
+### Windows
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment.
+
+### macOS / Linux
+
+```bash
+source .venv/bin/activate
+```
+
+### Windows (Command Prompt)
+
+```cmd
+.venv\Scripts\activate
+```
+
+### Windows (PowerShell)
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Upgrade pip.
+
+```bash
+python -m pip install --upgrade pip
+```
+
+Install dependencies.
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the backend.
+
+```bash
+uvicorn app.main:app --reload
+```
+
+The API will be available at
+
+http://localhost:8000
+
+FastAPI documentation
+
+http://localhost:8000/docs
+
+## Frontend Setup
+
+Navigate to the frontend folder.
+
+```bash
+cd frontend
+```
+
+Install dependencies.
+
+```bash
+npm install
+```
+
+Start the development server.
+
+```bash
+npm run dev
+```
+
+Open
+
+http://localhost:3000
+
+## Running the Project
+
+Backend
+
+...
+
+Frontend
+
+...
+
+## Environment Variables
+
+...
+
+## Architecture
+
+...
+
+## Future Improvements
+
+...
+
+## License
+
+MIT
